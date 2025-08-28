@@ -1,0 +1,23 @@
+#profile {
+  background-color: var(--surface-color);
+  .profile-name {
+    max-width: 18.5rem;
+  }
+
+
+  @media (width >= 80em) {
+    .profile-container {
+        display: flex;
+
+      & .profile-name {
+        max-width: 24rem;
+      }
+    }
+    .icons-profile {
+      margin-left: auto;
+      width: 17.5rem;
+      
+    }
+
+  }
+}

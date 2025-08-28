@@ -1,0 +1,9 @@
+header{
+    background-color: var(--surface-color);
+    & .container{
+        padding-block: var(--py-sm);
+        & img{
+            margin-right: auto;
+        }
+    }
+}
